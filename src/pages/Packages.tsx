@@ -1,7 +1,5 @@
 import { useNavigate } from 'react-router-dom';
 import { useState } from 'react';
-import hero from '../assets/chobe.jpg';
-import game from '../assets/elephants.jpg';
 import livingstone from '../assets/livingstone.jpg';
 
 export function Packages() {
@@ -26,7 +24,10 @@ export function Packages() {
 
       {/* HERO */}
       <div className="relative h-[80vh] w-full">
-        <img src={hero} className="w-full h-full object-cover" />
+        <img 
+        src="https://res.cloudinary.com/dvfky6upl/image/upload/q_auto/f_auto/v1775477380/chobe_ksp1ne.jpg" 
+        className="w-full h-full object-cover" 
+        />
         <div className="absolute inset-0 bg-black/40 flex flex-col items-center justify-center text-center px-4">
           <h1 className="text-4xl md:text-5xl font-bold text-white mb-4">
             Experience Chobe & Victoria Falls
@@ -101,7 +102,10 @@ export function Packages() {
           <div className="bg-[#2F5D50] text-white text-center py-2 px-4">
             <p className="text-xs font-bold uppercase tracking-widest">2 Night – Chobe Safari &amp; Riverside Relaxation</p>
           </div>
-          <img src={game} className="h-52 w-full object-cover" />
+          <img
+          src="https://res.cloudinary.com/dvfky6upl/image/upload/q_auto/f_auto/v1775477642/elephants_arsqly.jpg" 
+          className="h-52 w-full object-cover" 
+          />
           <div className="p-6">
             <h3 className="text-xl font-serif font-bold text-center mb-4">A Perfect, Immersive Bush &amp; River Escape</h3>
             <div className="flex gap-6 items-start">

@@ -7,21 +7,21 @@ import { Autoplay, EffectFade, Navigation } from 'swiper/modules';
 
 import { Link } from 'react-router-dom';
 
-import hero1 from '../assets/hero1.jpg';
-import hero2 from '../assets/hero2.jpg';
-import hero3 from '../assets/hero3.jpg';
+const hero1 = 'https://res.cloudinary.com/dvfky6upl/image/upload/q_auto/f_auto/v1775478145/hero1_utibrj.jpg';
+const hero2 = 'https://res.cloudinary.com/dvfky6upl/image/upload/q_auto/f_auto/v1775478142/hero2_a4ovg8.jpg';
+const hero3 = 'https://res.cloudinary.com/dvfky6upl/image/upload/q_auto/f_auto/v1775478139/hero3_zziool.jpg';
 
-import activity1 from '../assets/elephants.jpg';
-import activity2 from '../assets/chobe.jpg';
-import activity3 from '../assets/livingstone.jpg';
-import activity4 from '../assets/vicfalls.jpg';
+const activity1 = 'https://res.cloudinary.com/dvfky6upl/image/upload/q_auto/f_auto/v1775477642/elephants_arsqly.jpg';
+const activity2 = 'https://res.cloudinary.com/dvfky6upl/image/upload/q_auto/f_auto/v1775477380/chobe_ksp1ne.jpg';
+const activity3 = 'https://res.cloudinary.com/dvfky6upl/image/upload/q_auto/f_auto/v1775477661/livingstone_ozruqu.jpg';
+const activity4 = 'https://res.cloudinary.com/dvfky6upl/image/upload/q_auto/f_auto/v1775479549/vicfalls_timvmq.jpg';
 
-import gallery1 from '../assets/home-gallery-01.jpg';
-import gallery2 from '../assets/home-gallery-02.jpg';
-import gallery3 from '../assets/home-gallery-03.jpg';
-import gallery4 from '../assets/home-gallery-04.jpg';
-import gallery5 from '../assets/home-gallery-05.jpg';
-import gallery6 from '../assets/premises900.jpg';
+const gallery1 = 'https://res.cloudinary.com/dvfky6upl/image/upload/q_auto/f_auto/v1775479041/home-gallery-01_cveeq3.jpg';
+const gallery2 = 'https://res.cloudinary.com/dvfky6upl/image/upload/q_auto/f_auto/v1775479041/home-gallery-02_bsyutl.jpg';
+const gallery3 = 'https://res.cloudinary.com/dvfky6upl/image/upload/q_auto/f_auto/v1775479043/home-gallery-03_ul7cnn.jpg';
+const gallery4 = 'https://res.cloudinary.com/dvfky6upl/image/upload/q_auto/f_auto/v1775479042/home-gallery-04_zejphv.jpg';
+const gallery5 = 'https://res.cloudinary.com/dvfky6upl/image/upload/q_auto/f_auto/v1775479043/home-gallery-05_fpykjd.jpg';
+const gallery6 = 'https://res.cloudinary.com/dvfky6upl/image/upload/q_auto/f_auto/v1775400597/exec_y0jhka.jpg';
 
 export function Home() {
 

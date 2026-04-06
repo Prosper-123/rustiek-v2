@@ -1,14 +1,14 @@
 import { Clock, MapPin, Phone, Star, Users } from 'lucide-react';
-import resturantImage from '../assets/restaurant.jpg';
-import restaurant1 from '../assets/restaurant1.jpg';
-import restaurant2 from '../assets/restaurant2.jpg';
-import restaurant3 from '../assets/restaurant3.jpg';
-import restaurant4 from '../assets/restaurant4.jpg';
-import restaurant5 from '../assets/restaurant5.jpg';
-import restaurant6 from '../assets/restaurant6.jpg';
-import restaurant7 from '../assets/restaurant7.jpg';
-import restaurant8 from '../assets/restaurant8.jpg';
-import restaurantMain from '../assets/restaurantMain.jpg';
+const resturantImage = 'https://res.cloudinary.com/dvfky6upl/image/upload/q_auto/f_auto/v1775483743/restaurant_l7zg83.jpg';
+const restaurant1 = 'https://res.cloudinary.com/dvfky6upl/image/upload/q_auto/f_auto/v1775483741/restaurant1_it5ell.jpg';
+const restaurant2 = 'https://res.cloudinary.com/dvfky6upl/image/upload/q_auto/f_auto/v1775483763/restaurant2_cfd0bo.jpg';
+const restaurant3 = 'https://res.cloudinary.com/dvfky6upl/image/upload/q_auto/f_auto/v1775483784/restaurant3_spzoau.jpg';
+const restaurant4 = 'https://res.cloudinary.com/dvfky6upl/image/upload/q_auto/f_auto/v1775483771/restaurant4_lpjzys.jpg';
+const restaurant5 = 'https://res.cloudinary.com/dvfky6upl/image/upload/q_auto/f_auto/v1775483786/restaurant5_cyhbk4.jpg';
+const restaurant6 = 'https://res.cloudinary.com/dvfky6upl/image/upload/q_auto/f_auto/v1775483757/restaurant6_pnlrrq.jpg';
+const restaurant7 = 'https://res.cloudinary.com/dvfky6upl/image/upload/q_auto/f_auto/v1775483765/restaurant7_wecjof.jpg';
+const restaurant8 = 'https://res.cloudinary.com/dvfky6upl/image/upload/q_auto/f_auto/v1775483784/restaurant8_gzwxes.jpg';
+const restaurantMain = 'https://res.cloudinary.com/dvfky6upl/image/upload/q_auto/f_auto/v1775483787/restaurantMain_lbb3hk.jpg';
 
 export function Restaurant() {
   const galleryImages = [restaurant1, restaurant2, restaurant3, restaurant4];

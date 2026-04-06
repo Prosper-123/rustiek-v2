@@ -1,8 +1,9 @@
 import { useNavigate } from 'react-router-dom';
-import chobe from '../assets/chobe.jpg';
-import elephants from '../assets/elephants.jpg';
-import livingstone from '../assets/livingstone.jpg';
-import vicfalls from '../assets/vicfalls.jpg';
+
+const chobe = 'https://res.cloudinary.com/dvfky6upl/image/upload/q_auto/f_auto/v1775477380/chobe_ksp1ne.jpg';
+const elephants = 'https://res.cloudinary.com/dvfky6upl/image/upload/q_auto/f_auto/v1775477642/elephants_arsqly.jpg';
+const livingstone = 'https://res.cloudinary.com/dvfky6upl/image/upload/q_auto/f_auto/v1775477661/livingstone_ozruqu.jpg';
+const vicfalls = 'https://res.cloudinary.com/dvfky6upl/image/upload/q_auto/f_auto/v1775479549/vicfalls_timvmq.jpg';
 
 const activities = [
   {

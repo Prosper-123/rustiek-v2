@@ -1,14 +1,14 @@
 import { Wine, Clock, MapPin, Phone } from 'lucide-react';
-import barImage from '../assets/bar.jpg';
-import bar1 from '../assets/bar1.jpg';
-import bar2 from '../assets/bar2.jpg';
-import bar3 from '../assets/bar3.jpg';
-import bar4 from '../assets/bar4.jpg';
-import barMain from '../assets/barMain.jpg';
-import bar5 from '../assets/bar5.jpg';
-import bar6 from '../assets/bar6.jpg';
-import bar7 from '../assets/bar7.jpg';
-import bar8 from '../assets/bar8.jpg';
+const barImage = 'https://res.cloudinary.com/dvfky6upl/image/upload/q_auto/f_auto/v1775482880/bar_wfajp4.jpg';
+const bar1 = 'https://res.cloudinary.com/dvfky6upl/image/upload/q_auto/f_auto/v1775482874/bar1_bo7o9d.jpg';
+const bar2 = 'https://res.cloudinary.com/dvfky6upl/image/upload/q_auto/f_auto/v1775482883/bar2_uesu16.jpg';
+const bar3 = 'https://res.cloudinary.com/dvfky6upl/image/upload/q_auto/f_auto/v1775482941/bar3_whpsiz.jpg';
+const bar4 = 'https://res.cloudinary.com/dvfky6upl/image/upload/q_auto/f_auto/v1775482895/bar4_spw8lh.jpg';
+const barMain = 'https://res.cloudinary.com/dvfky6upl/image/upload/q_auto/f_auto/v1775482904/barMain_rpf7cj.jpg';
+const bar5 = 'https://res.cloudinary.com/dvfky6upl/image/upload/q_auto/f_auto/v1775482947/bar5_uwjgyq.jpg';
+const bar6 = 'https://res.cloudinary.com/dvfky6upl/image/upload/q_auto/f_auto/v1775482917/bar6_jhlqgj.jpg';
+const bar7 = 'https://res.cloudinary.com/dvfky6upl/image/upload/q_auto/f_auto/v1775482921/bar7_dibbw4.jpg';
+const bar8 = 'https://res.cloudinary.com/dvfky6upl/image/upload/q_auto/f_auto/v1775482900/bar8_p64fwb.jpg';
 
 export function Bar() {
   return (

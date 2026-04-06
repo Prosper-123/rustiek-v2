@@ -1,5 +1,4 @@
 import { Award, Users, Globe, Shield } from 'lucide-react';
-import about from '../assets/about.jpg';
 
 const stats = [
   { label: 'Years of Excellence', value: '20+' },
@@ -43,7 +42,7 @@ export function About() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-16">
           <div>
             <img
-              src={about}
+              src="https://res.cloudinary.com/dvfky6upl/image/upload/q_auto/f_auto/v1775487310/about_vzdbrv.jpg"
               alt="Hotel exterior"
               className="rounded-lg shadow-lg w-full h-96 object-cover"
             />

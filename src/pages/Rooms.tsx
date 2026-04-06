@@ -2,23 +2,23 @@ import { useState, useEffect } from 'react';
 import { ArrowRight, Wifi, Tv, Coffee, Bath, Utensils, ParkingMeter as Parking } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
-import aFrame1 from '../assets/frame-1.jpg';
-import aFrame2 from '../assets/frame-2.jpg';
-import aFrame3 from '../assets/frame-3.jpg';
-import aFrame4 from '../assets/frame-4.jpg';
-import aFrame5 from '../assets/frame-5.jpg'; 
+const aFrame1 = 'https://res.cloudinary.com/dvfky6upl/image/upload/q_auto/f_auto/v1775481789/frame-1_qm1oov.jpg';
+const aFrame2 = 'https://res.cloudinary.com/dvfky6upl/image/upload/q_auto/f_auto/v1775481814/frame-2_h2dzq1.jpg';
+const aFrame3 = 'https://res.cloudinary.com/dvfky6upl/image/upload/q_auto/f_auto/v1775481830/frame-3_pbrgps.jpg';
+const aFrame4 = 'https://res.cloudinary.com/dvfky6upl/image/upload/q_auto/f_auto/v1775481898/frame-4_r6tgkd.jpg';
+const aFrame5 = 'https://res.cloudinary.com/dvfky6upl/image/upload/q_auto/f_auto/v1775481908/frame-5_eqstfw.jpg'; 
 
-import executive1 from '../assets/executive-1.jpg';
-import executive2 from '../assets/executive-2.jpg';
+const executive1 = 'https://res.cloudinary.com/dvfky6upl/image/upload/q_auto/f_auto/v1775482149/executive-1_n476c9.jpg';
+const executive2 = 'https://res.cloudinary.com/dvfky6upl/image/upload/q_auto/f_auto/v1775482171/executive-2_z6j0sp.jpg';
 
-import standard1 from '../assets/standard-1.jpg';
-import standard2 from '../assets/standard-2.jpg';
-import standard3 from '../assets/standard-3.jpg';
-import standard4 from '../assets/standard-4.jpg';
+const standard1 = 'https://res.cloudinary.com/dvfky6upl/image/upload/q_auto/f_auto/v1775482248/standard-1_yejn84.jpg';
+const standard2 = 'https://res.cloudinary.com/dvfky6upl/image/upload/q_auto/f_auto/v1775482261/standard-2_dbjpvl.jpg';
+const standard3 = 'https://res.cloudinary.com/dvfky6upl/image/upload/q_auto/f_auto/v1775482276/standard-3_dkvaqk.jpg';
+const standard4 = 'https://res.cloudinary.com/dvfky6upl/image/upload/q_auto/f_auto/v1775482303/standard-4_qbtqgo.jpg';
 
-import floating1 from '../assets/floating-1.jpg';
-import floating2 from '../assets/floating-2.jpg';
-import floating3 from '../assets/floating-3.jpg';
+const floating1 = 'https://res.cloudinary.com/dvfky6upl/image/upload/q_auto/f_auto/v1775482584/floating-1_tzykga.jpg';
+const floating2 = 'https://res.cloudinary.com/dvfky6upl/image/upload/q_auto/f_auto/v1775482585/floating-2_psuwsa.jpg';
+const floating3 = 'https://res.cloudinary.com/dvfky6upl/image/upload/q_auto/f_auto/v1775482594/floating-3_z77yl3.jpg';
 
 const categorizedRooms = {
   'Floating Rooms': [
